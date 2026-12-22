@@ -1,0 +1,23 @@
+"lang" 
+{ 
+"Language" "English" 
+"Tokens" 
+{
+	"nmo_blizzard_Obj1"		"Follow the lights towards the radio tower"
+	"nmo_blizzard_Obj2"		"Fill up the gas can and pour it on the iced over entrance"
+	"nmo_blizzard_Obj3"		"Use a flare to set the gasoline on fire"
+	"nmo_blizzard_Obj4"		"Find a keycard to access the backup generators"
+	"nmo_blizzard_Obj5"		"Turn on the backup power supply"
+	"nmo_blizzard_Obj6"		"Use the ladder to get into the dormitory"
+	"nmo_blizzard_Obj6_1"		"Find a keycard to get back to the main building"
+	"nmo_blizzard_Obj7"		"Get into the armory"
+	"nmo_blizzard_Obj8"		"Carry the explosives underground and breach into the thermal plant"
+	"nmo_blizzard_Obj8_1"		"Open the thermal vent exhaust valves to destroy the shelters"
+	"nmo_blizzard_Obj8_2"		"Escape back out of the tunnels"
+	"nmo_blizzard_Obj9"		"Head back to the comms center and radio for evacuation"
+	"nmo_blizzard_Obj10"		"Launch the signal flare and hold out until the helicopter arrives"
+	"nmo_blizzard_Obj11"		"Extinguish the fire in the hangar"
+	"nmo_blizzard_Obj12"		"Cut through the fallen tower with a welding tool"
+	"nmo_blizzard_Obj13"		"Roll the fuel barrel to the snowcat and extract"
+}
+}
