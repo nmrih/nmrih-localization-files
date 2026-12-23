@@ -1,0 +1,23 @@
+"lang" 
+{ 
+"Language" "schinese" 
+"Tokens" 
+{
+	"nmo_blizzard_Obj1"		"跟随灯光前往无线电塔"
+	"nmo_blizzard_Obj2"		"把油桶加满，将汽油浇在结冰的入口上"
+	"nmo_blizzard_Obj3"		"用信号弹点燃汽油"
+	"nmo_blizzard_Obj4"		"找到门禁卡后进入备用发电机房"
+	"nmo_blizzard_Obj5"		"启动备用电源"
+	"nmo_blizzard_Obj6"		"使用梯子进入宿舍"
+	"nmo_blizzard_Obj6_1"		"找到门禁卡，返回主楼"
+	"nmo_blizzard_Obj7"		"进入军械库"
+	"nmo_blizzard_Obj8"		"把炸药运到地下，爆破进入热力站"
+	"nmo_blizzard_Obj8_1"		"打开热力通风口的排气阀，摧毁避难所"
+	"nmo_blizzard_Obj8_2"		"沿原路逃离隧道"
+	"nmo_blizzard_Obj9"		"返回通讯中心，用无线电呼叫撤离"
+	"nmo_blizzard_Obj10"		"发射信号弹，坚守到直升机抵达"
+	"nmo_blizzard_Obj11"		"扑灭机库里的火"
+	"nmo_blizzard_Obj12"		"用焊枪切开倒塌的无线电塔"
+	"nmo_blizzard_Obj13"		"将油桶滚向雪地车并撤离"
+}
+}
