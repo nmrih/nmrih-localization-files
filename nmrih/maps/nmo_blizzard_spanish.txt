@@ -1,0 +1,23 @@
+"lang" 
+{ 
+"Language" "Spanish" 
+"Tokens" 
+{
+	"nmo_blizzard_Obj1"		"Sigue las luces hacia la torre de radio"
+	"nmo_blizzard_Obj2"		"Llena el bidón con gasolina y viértela sobre la entrada congelada"
+	"nmo_blizzard_Obj3"		"Usa la bengala para quemar la gasolina"
+	"nmo_blizzard_Obj4"		"Busca una tarjeta para acceder a los generadores de respaldo"
+	"nmo_blizzard_Obj5"		"Enciende el generador de respaldo"
+	"nmo_blizzard_Obj6"		"Usa la escalera para entrar al dormitorio"
+	"nmo_blizzard_Obj6_1"		"Busca una tarjeta para volver al edificio principal"
+	"nmo_blizzard_Obj7"		"Entra a la armería"
+	"nmo_blizzard_Obj8"		"Lleva los explosivos al área subterránea y ábrete paso hacia la planta termal"
+	"nmo_blizzard_Obj8_1"		"Abre las válvulas de la ventilación de escape termal para destruir los refugios"
+	"nmo_blizzard_Obj8_2"		"Escapa de los túneles"
+	"nmo_blizzard_Obj9"		"Vuelve al centro de comunicaciones y pide un rescate por radio"
+	"nmo_blizzard_Obj10"		"Lanza la bengala como señal y sobrevive hasta que llegue el helicóptero"
+	"nmo_blizzard_Obj11"		"Apaga el fuego en el hangar"
+	"nmo_blizzard_Obj12"		"Ábrete paso por la torre caída con un soldador"
+	"nmo_blizzard_Obj13"		"Rueda el barril de combustible hacia la oruga de nieve y escapa"
+}
+}
