@@ -721,7 +721,40 @@
 		"AsylumVoice.RitualComplete2"	"<len:1.85>等一下，這不太對勁。 <delay:1.9><len:2.3>你……你是不是拿桶子當頭用？ <delay:4.3><len:5.3>你為什麼要……不管了。 進行 B 計畫吧！退後！"
 		"AsylumVoice.SecurityShutters"	"<len:3.9>你得要進入餐廳。 通往那裡的路封死了，<delay:4.1><len:3>你得去警衛室開門。"
 		"AsylumVoice.SecurityShutters2"	"<len:5.1>很好，既然保全門開了，現在你可以從二樓到中庭。 <delay:5.3><len:1.8><b>從二樓。"
-		
+
+		// Blizzard
+		"BlizzardVoice.Pilot01"	"<len:2.8><I>[無線電] 孔斯峽灣，LN-OKT 呼叫。<delay:3.0><len:1.7><I>這邊安靜的不得了。<delay:4.9><len:3.5><I>你們的小計劃沒有出差錯吧？<delay:8.8><len:1.7><I>有人聽到我說話嗎？<delay:11.5><len:3.1><I>好了吧各位，有人聽得到吧。"
+		"BlizzardVoice.Pilot02" "<len:3.0><I>[無線電] 孔斯峽灣，OKT-勾 呼叫。<delay:3.0><len:2.4><I>剛剛聽到你們那邊傳來了爆炸聲。<delay:5.4><len:3.3><I>我會把那當作那邊還有人生還的跡象。<delay:8.8><len:3.2><I>如果有誰接到這段訊息，請找無線電與我聯繫。<delay:12.1><len:2.4><I>通過話以後，我就會馬上去準備直昇機。"
+		"BlizzardVoice.Pilot03" "<len:2.5>[無線電干擾]<delay:2.7><len:3.2><I>[無線電] 孔斯峽灣，LN-OKT 呼叫，我們收到了。<delay:5.9><len:2.5><I>算你福大命大──我們過去只要幾分鐘，<delay:8.4><len:2.8><I>而且這是最後一班逃生的直昇機了。<delay:11.2><len:3.1><I>我們會去接你，但是這場狂風讓我們操縱有些勉強。<delay:14.3><len:2.4><I>你去著陸區發出信號光束，<delay:16.7><len:1.9><I>剩下就交給我們。<delay:17.8><len:2.7>[無線電雜音]"
+		"BlizzardVoice.Pilot04" "<len:2.7><I>[直昇機擴音器] 晚安呀各位，機長廣播。<delay:2.7><len:2.5><I>這架 OKT-勾 將從斯瓦爾巴<delay:5.2><len:2.6><I>直飛「這裡以外哪裡都好」。<delay:7.9><len:3.7><I>提醒各位先生女士，這是一般禁菸的航班<delay:11.6><len:2.2><I>起飛前請先將所有<delay:13.8><len:2.7><I>個人電子設備關閉。<delay:16.6><len:2.3><I>感謝您搭乘極地航空。<delay:18.9><len:2.5><I>自己撐著點，我們來接你了。"
+		"BlizzardVoice.Pilot05"	"<len:2.4><I>[直昇機擴音器] 先為機件異常向各位先生女士抱歉。<delay:2.4><len:4.3><I>我們的維修團隊過去幾周都沒有辦法好好上班……<delay:7.4><len:2.7><I>哇！搞什麼啊？"
+		"BlizzardVoice.Pilot06"	"<len:1.8><I>[直昇機擴音器] 小小報告一下。<delay:1.8><len:3.5><I>這其實是我第一次駕駛這種東西。<delay:5.3><len:1.4><I>飛得還不錯吧？<delay:6.7><len:1.8><I>現在我來試試……"
+		"BlizzardVoice.Pilot07"	"<len:2.6><I>[直昇機擴音器] 降落恐怕會有點不穩。<delay:2.6><len:1.9><I>不會多收錢的……<delay:4.5><len:1.5>[殭屍吼叫]<delay:5.0><len:1.7><I>喂，後面是什麼情型？<delay:6.7><len:1.5><I>他還好嗎？<delay:8.4><len:1.8><I>不要讓他靠近──<delay:9.5><len:1.5>[槍聲]"
+		"BlizzardVoice.Pilot08"	"<len:3.0><I>[直昇機擴音器] 好哩，我們靠近塔台了。<delay:3.0><len:3.2><I>都看不見纜線，但我們應該不會撞上……"
+		"BlizzardVoice.Pilot09"	"<len:1.8><I>[直昇機擴音器] 靠！"
+		"BlizzardVoice.Pilot10"	"<len:1.8><I>[直昇機擴音器] 靠！"
+		"BlizzardVoice.Pilot11"	"<len:1.8>[殭屍大吼]<delay:0.0><len:1.8><I>[直昇機擴音器] 靠！"
+		"BlizzardVoice.Pilot12"	"<len:1.8><I>[直昇機擴音器] 哇靠！"
+		"BlizzardVoice.Pilot13"	"<len:1.8><I>[直昇機擴音器] 靠！"
+		"BlizzardVoice.Researcher01"	"<len:1.3>嘿，你啊！<delay:1.4><len:1.3>過來一下。"
+		"BlizzardVoice.Researcher02"	"<len:3.7>看你那樣子，我猜你大概不是救援隊的人吧。<delay:3.8><len:3.3>如果你在找逃出去的辦法，這邊有台無線電，<delay:7.1><len:4.5>但是在我們底下的庇護所安全之前我不會打開這扇門。<delay:11.7><len:2.6>底下有幾千幾百隻壞東西。<delay:14.5><len:2.4>首先恢復電力。<delay:16.9><len:1.9>那樣就進得了軍械室了──<delay:18.8><len:3.3>裡面應該有一些炸藥可以好好派上用場。<delay:22.2><len:3.6>你們搞定地下室的庇護所後，我就開門放人進來。<delay:25.9><len:1.5>你意下如何？"
+		"BlizzardVoice.Researcher03"	"<len:1.4>聊得愉快。<delay:1.5><len:2.9>來，我幫你開那邊的門。<delay:4.6><len:1.6>加油囉。"
+		"BlizzardVoice.Researcher04"	"<len:1.5>人還在嗎？<delay:1.6><len:3.4>地下室那些東西可不會自己引爆。"
+		"BlizzardVoice.Researcher05"	"<len:2.3>快去快去，別浪費時間了。"
+		"BlizzardVoice.Researcher06"	"<len:1.4>打不穿了。<delay:1.5><len:1.7>厲不厲害？"
+		"BlizzardVoice.Researcher07"	"<len:3.5>你的交涉技倆還有待加強。"
+		"BlizzardVoice.Researcher08"	"<len:2.9>好，看樣子電是成功通了。<delay:2.9><len:2.6>拿到軍械室的炸藥了沒？<delay:5.7><len:2.9>密碼應該會在辦公電腦上。<delay:8.6><len:2.3>拿到那些好傢伙，去地下室<delay:10.9><len:2.7>想辦法處理掉那些庇護所。<delay:13.6><len:3.0>凱旋歸來以後我就放人進來。"
+
+		"blizzard.compstartup"		"<sfx>[電腦開機]"
+		"blizzard.flareignite"		"<sfx>[信號彈燃燒]"
+		"blizzard.gaspour"		"<sfx>[燃料筒灌油]"
+		"blizzard.gassplash"		"<sfx>[燃油撒上冰面]"
+		"blizzard.heliimpact"		"<sfx>[直昇機最毀]"
+		"blizzard.helialarm"		"<sfx>[直昇機警報大作]"
+		"blizzard.iceboiling"		"<sfx>[冰面發出嘶聲融化]"
+		"blizzard.towercablesnap"	"<sfx>[鋼纜斷裂]"
+		"blizzard.snow_rise"		"<sfx>[殭屍從雪中出沒]"
+
 		// Broadway2
 		"Broadway2Voice.Extraction"	"<len:2.1>注意，注意。 <delay:2.7><len:4.7>如果有誰聽得見，你們得立刻馬上到屋頂上來等待救援。<delay:8><len:2.9>再過五分鐘政府就要投炸彈了。<delay:11.8><len:2.7>拜託，快點逃。"
 		
