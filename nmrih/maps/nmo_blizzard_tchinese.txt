@@ -1,0 +1,23 @@
+"lang" 
+{ 
+"Language" "TChinese" 
+"Tokens" 
+{
+	"nmo_blizzard_Obj1"		"跟隨照明前往無線電塔"
+	"nmo_blizzard_Obj2"		"灌飽燃料筒潑撒在結凍的大門上"
+	"nmo_blizzard_Obj3"		"使用信號彈引燃燃油"
+	"nmo_blizzard_Obj4"		"找到通行證使用備用發電機組"
+	"nmo_blizzard_Obj5"		"啟動備用電力"
+	"nmo_blizzard_Obj6"		"使用梯子抵達宿舍"
+	"nmo_blizzard_Obj6_1"		"找一張通行證返回主要大樓"
+	"nmo_blizzard_Obj7"		"進入軍械室"
+	"nmo_blizzard_Obj8"		"帶著炸藥到地下室，強行進入熱力發電廠"
+	"nmo_blizzard_Obj8_1"		"打開熱氣排風氣閥摧毀庇護所"
+	"nmo_blizzard_Obj8_2"		"從隧道逃回去"
+	"nmo_blizzard_Obj9"		"回到通訊中心使用無線電呼叫疏散救援"
+	"nmo_blizzard_Obj10"		"發出信號彈，撐到直昇機抵達"
+	"nmo_blizzard_Obj11"		"撲滅機廠火勢"
+	"nmo_blizzard_Obj12"		"利用銲槍穿越倒下的電塔"
+	"nmo_blizzard_Obj13"		"把油桶滾向雪地車並逃生"
+}
+}
