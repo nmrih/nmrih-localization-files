@@ -730,7 +730,7 @@
 		"BlizzardVoice.Pilot05"	"<len:2.4><I>[直昇機擴音器] 先為機件異常向各位先生女士抱歉。<delay:2.4><len:4.3><I>我們的維修團隊過去幾周都沒有辦法好好上班……<delay:7.4><len:2.7><I>哇！搞什麼啊？"
 		"BlizzardVoice.Pilot06"	"<len:1.8><I>[直昇機擴音器] 小小報告一下。<delay:1.8><len:3.5><I>這其實是我第一次駕駛這種東西。<delay:5.3><len:1.4><I>飛得還不錯吧？<delay:6.7><len:1.8><I>現在我來試試……"
 		"BlizzardVoice.Pilot07"	"<len:2.6><I>[直昇機擴音器] 降落恐怕會有點不穩。<delay:2.6><len:1.9><I>不會多收錢的……<delay:4.5><len:1.5>[殭屍吼叫]<delay:5.0><len:1.7><I>喂，後面是什麼情型？<delay:6.7><len:1.5><I>他還好嗎？<delay:8.4><len:1.8><I>不要讓他靠近──<delay:9.5><len:1.5>[槍聲]"
-		"BlizzardVoice.Pilot08"	"<len:3.0><I>[直昇機擴音器] 好哩，我們靠近塔台了。<delay:3.0><len:3.2><I>都看不見纜線，但我們應該不會撞上……"
+		"BlizzardVoice.Pilot08"	"<len:3.0><I>[直昇機擴音器] 好哩，我們靠近電塔了。<delay:3.0><len:3.2><I>都看不見電纜線，但我們應該不會撞上……"
 		"BlizzardVoice.Pilot09"	"<len:1.8><I>[直昇機擴音器] 靠！"
 		"BlizzardVoice.Pilot10"	"<len:1.8><I>[直昇機擴音器] 靠！"
 		"BlizzardVoice.Pilot11"	"<len:1.8>[殭屍大吼]<delay:0.0><len:1.8><I>[直昇機擴音器] 靠！"
