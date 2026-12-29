@@ -13,14 +13,14 @@
 "MainMenu_FindServers"			"ENCONTRAR SERVIDORES"
 "MainMenu_CreateServer"			"CREAR SERVIDOR"
 "MainMenu_CharacterSelect"		"ELECCIÓN DE PERSONAJE"
-"MainMenu_Addons"				"ADMINISTRADOR DE ADD-ONS"
+"MainMenu_Addons"				"ADD-ONS"
 "MainMenu_Options"				"OPCIONES"
 "MainMenu_Quit"					"SALIR"
 
 "MainMenu_ResumeGame"			"CONTINUAR PARTIDA"
 "MainMenu_Disconnect"			"DESCONECTAR"
 "MainMenu_PlayerList"			"SILENCIAR JUGADORES"
-"MainMenu_CallVote"				"PEDIR VOTACIÓN"
+"MainMenu_CallVote"				"INICIAR VOTACIÓN"
 
 "NMRiH_Dev_NextObjective"		"Próximo Objetivo: %s1"
 
@@ -437,7 +437,7 @@
 "Addon_Manager_FailedToImportCfg"		"El importado de la configuración del add-on ha fallado. El archivo es inválido."
 
 "Addon_Manager_PreviewCacheCleared_Title"	"Limpiado el cache"
-"Addon_Manager_PreviewCacheCleared_Message"	"El cache de imágen de vista anticipada ha sido limpiado."
+"Addon_Manager_PreviewCacheCleared_Message"	"El cache de imagen de vista anticipada ha sido limpiado."
 
 "Addon_Manager_ConfigReset_Confirm"	"¿Estás seguro de que quieres reiniciar la configuración de tus add-ons? Se perderá tu orden de cargado y la configuración de activado/desactivado."
 
